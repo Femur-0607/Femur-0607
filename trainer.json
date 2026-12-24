@@ -204,9 +204,9 @@
     }
   },
   "trainer": {
-    "grassExp": 20550
+    "grassExp": 20750
   },
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
